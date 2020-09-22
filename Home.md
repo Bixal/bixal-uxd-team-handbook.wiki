@@ -1,3 +1,5 @@
+This page is for collecting the most frequently used and referenced tools and artifacts from across the Bixal Design ecosystem.
+
 # Toolkits & Playbooks
 
 -   [Bixal Methods Toolkit](https://bixal.github.io/methods/ "https://bixal.github.io/methods/")  
