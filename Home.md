@@ -68,7 +68,7 @@ This page is for collecting the most frequently used and referenced tools and ar
 
 -   [Design Team Values](https://bixal.invisionapp.com/freehand/document/g9OrqJwrG "https://bixal.invisionapp.com/freehand/document/g9orqjwrg")  
     Freehand WIP
--   [UX Design Practice Charter](https://ux-design-practice-charter.webflow.io/ "https://ux-design-practice-charter.webflow.io/")  
+-   [UX Design Practice Charter](https://bixal.github.io/uxd-practice-charter/)  
     A working definition of the practice of User Experience (UX) Design, as it exists today at Bixal.
 -   [UX Design Team Handbook](https://bixal.github.io/bixal-uxd-team-handbook/ "https://bixal.github.io/bixal-uxd-team-handbook/")  
     The purpose of this tool is to collaborate on and document and the practices and expectations of the UX Design Team at Bixal.
