@@ -47,7 +47,7 @@ This page is for collecting the most frequently used and referenced tools and ar
     -   [Move.mil](https://bixal.invisionapp.com/boards/EY3X4B46VJP/ "https://bixal.invisionapp.com/boards/ey3x4b46vjp/")
     -   [Seattle Public Library](https://bixal.invisionapp.com/boards/GH3XULU658Y/ "https://bixal.invisionapp.com/boards/gh3xulu658y/")  (A design challenge from SSA)
 -   Curated collections of artifacts that tell the story of a project
--   [FEMA Video Showcase](https://vimeo.com/showcase/6593914 "https://vimeo.com/showcase/6593914")  (password: FEMA)
+-   [FEMA Video Showcase](https://vimeo.com/showcase/6593914 "https://vimeo.com/showcase/6593914")
 -   Research & Experience Design ([Edit](https://bixal.invisionapp.com/d/main#/projects/boards/6657931 "https://bixal.invisionapp.com/d/main#/projects/boards/6657931"),  [Share](https://bixal.invisionapp.com/boards/4F3YPAJ5XYB/ "https://bixal.invisionapp.com/boards/4f3ypaj5xyb/"))  
     A collection of user research and experience design deliverable artifacts from across projects
 -   [The Exchange](https://bixal.invisionapp.com/freehand/document/PI5kD1AOC "https://bixal.invisionapp.com/freehand/document/pi5kd1aoc")  
