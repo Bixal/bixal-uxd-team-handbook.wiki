@@ -3,7 +3,7 @@ This page is for collecting the most frequently used and referenced tools and ar
 # Toolkits & Playbooks
 
 -   [Bixal Methods Toolkit](https://bixal.github.io/methods/ "https://bixal.github.io/methods/")  
-    A collection of tools to bring human-centered design into your project.
+    A guide to help practice and promote human-centered design and agile delivery to improve outcomes.
 -   [Bixal CX Toolkit](https://bixal365.sharepoint.com/:p:/s/SSA/EbNhjcAft3BMg65P3EVVAbsBcJ6hUKWlrYfBOfmHmi7QrA?e=2XXC3m "https://bixal365.sharepoint.com/:p:/s/ssa/ebnhjcaft3bmg65p3evvabsbcj6hukwlryfbofmhmi7qra?e=2xxc3m")  
     Bixal’s CX Toolkit briefly outlines the objectives, methods and roles needed to bring a CX perspective to the solutions we deliver to federal agencies. These are provided at a “framework” level.
 -   [U.S. Digital Services Playbook](https://playbook.cio.gov/#introduction "https://playbook.cio.gov/#introduction")  
