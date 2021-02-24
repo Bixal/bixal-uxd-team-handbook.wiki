@@ -68,7 +68,7 @@ This page is for collecting the most frequently used and referenced tools and ar
 -   [Design Team Values](https://bixal.invisionapp.com/freehand/document/g9OrqJwrG "https://bixal.invisionapp.com/freehand/document/g9orqjwrg")  
     Freehand WIP
 -   [UX Design Practice Charter](https://bixal.github.io/uxd-practice-charter/)  
-    A working definition of the practice of User Experience (UX) Design, as it exists today at Bixal.
+    A description of the practice of User Experience (UX) Design, as it exists today at Bixal.
 -   [UX Design Team Handbook](https://bixal.github.io/bixal-uxd-team-handbook/ "https://bixal.github.io/bixal-uxd-team-handbook/")  
     The purpose of this tool is to collaborate on and document and the practices and expectations of the UX Design Team at Bixal.
 -   [Meeting Culture Manifesto](https://teams.microsoft.com/l/message/19:3ce3347ee629400f949687a4d88f40f3@thread.skype/1588696439815?tenantId=31448150-d5ea-4e0e-bf63-51be057306d3&groupId=7fc2ef2a-b9d0-4c4c-96d5-398ad6d37f2b&parentMessageId=1588696439815&teamName=Bixal%20Internal&channelName=General&createdTime=1588696439815 "https://teams.microsoft.com/l/message/19:3ce3347ee629400f949687a4d88f40f3@thread.skype/1588696439815?tenantid=31448150-d5ea-4e0e-bf63-51be057306d3&groupid=7fc2ef2a-b9d0-4c4c-96d5-398ad6d37f2b&parentmessageid=1588696439815&teamname=bixal%20internal&channelname=general&createdtime=1588696439815") ([Mindful Meeting template](https://pglevy.github.io/mindful-meeting-invitation/ "https://pglevy.github.io/mindful-meeting-invitation/"))  
