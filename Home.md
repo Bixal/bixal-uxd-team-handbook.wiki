@@ -40,13 +40,12 @@ This page is for collecting the most frequently used and referenced tools and ar
 
 # Showcase & Artifacts
 
--   Project Scrapbooks
+-   Project Scrapbooks: curated collections of artifacts that tell the story of a project
     -   [HHS Intranet](https://bixal.invisionapp.com/boards/4M3VZ9BK2S5 "https://bixal.invisionapp.com/boards/4m3vz9bk2s5")
     -   [PEO EIS](https://bixal.invisionapp.com/boards/7J3V2DTT4EV/ "https://bixal.invisionapp.com/boards/7j3v2dtt4ev/")  (The Army's IT website)
     -   [WIOA State Plans](https://bixal.invisionapp.com/boards/HY3X4HU9M4X/ "https://bixal.invisionapp.com/boards/hy3x4hu9m4x/")
     -   [Move.mil](https://bixal.invisionapp.com/boards/EY3X4B46VJP/ "https://bixal.invisionapp.com/boards/ey3x4b46vjp/")
     -   [Seattle Public Library](https://bixal.invisionapp.com/boards/GH3XULU658Y/ "https://bixal.invisionapp.com/boards/gh3xulu658y/")  (A design challenge from SSA)
--   Curated collections of artifacts that tell the story of a project
 -   [FEMA Video Showcase](https://vimeo.com/showcase/6593914 "https://vimeo.com/showcase/6593914")
 -   Research & Experience Design ([Edit](https://bixal.invisionapp.com/d/main#/projects/boards/6657931 "https://bixal.invisionapp.com/d/main#/projects/boards/6657931"),  [Share](https://bixal.invisionapp.com/boards/4F3YPAJ5XYB/ "https://bixal.invisionapp.com/boards/4f3ypaj5xyb/"))  
     A collection of user research and experience design deliverable artifacts from across projects
