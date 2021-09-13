@@ -21,6 +21,8 @@ This page is for collecting the most frequently used and referenced tools and ar
     A guide on agile principles and practices from 18F.
 -   [Inclusive Design Principles](https://inclusivedesignprinciples.org/ "https://inclusivedesignprinciples.org/")  
     A set of principles intended to give anyone involved in the design and development of websites and applications a broad approach to inclusive design.
+-   [Microsoft Inclusive Design](https://www.microsoft.com/design/inclusive/)  
+    A comprehensive introduction to inclusive design with activity toolkits and guides.
 -   [Paperwork Reduction Act (PRA)](https://pra.digital.gov/ "https://pra.digital.gov/")  
     A guide from Digital.gov explaining what PRA is, when it applies, and how it impacts our work on federal projects.
 -   [21st Century Integrated Digital Experience Act (IDEA)](https://digital.gov/resources/21st-century-integrated-digital-experience-act/ "https://digital.gov/resources/21st-century-integrated-digital-experience-act/")  
