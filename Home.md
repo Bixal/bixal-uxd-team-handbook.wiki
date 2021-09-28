@@ -56,6 +56,8 @@ This page is for collecting the most frequently used and referenced tools and ar
 
 # Brand
 
+- [Brand Guidelines](https://drive.google.com/drive/u/1/folders/1_-fFwALwxT8t0c3p0G9eWvAXL4dix4bL)  
+  The key ideas, messages and expressions that define the Bixal purpose and tell our story.
 -   [Email signature](https://bixal-signature.herokuapp.com/ "https://bixal-signature.herokuapp.com/")  
     A tool for creating your brand-compliant email signature.
 -   [Document and Presentation Templates](https://bixal365.sharepoint.com/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=geLoR0&viewid=2b3e52e1%2D3819%2D40e3%2D8afa%2D5ffe18c93e98&id=%2FShared%20Documents%2F2020%20Rebrand%20Templates&utm_source=All+Contacts&utm_campaign=82a06ad27f-EMAIL_CAMPAIGN_2020_07_10_12_22&utm_medium=email&utm_term=0_9f30a32e6d-82a06ad27f-338872387 "https://bixal365.sharepoint.com/shared%20documents/forms/allitems.aspx?csf=1&web=1&e=gelor0&viewid=2b3e52e1%2d3819%2d40e3%2d8afa%2d5ffe18c93e98&id=%2fshared%20documents%2f2020%20rebrand%20templates&utm_source=all+contacts&utm_campaign=82a06ad27f-email_campaign_2020_07_10_12_22&utm_medium=email&utm_term=0_9f30a32e6d-82a06ad27f-338872387")  
